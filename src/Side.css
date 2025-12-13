@@ -1,0 +1,116 @@
+.main-container {
+  display: flex;
+}
+
+.sidebar {
+  width: 200px;
+  background: rgb(245, 242, 238);
+  padding: 20px;
+  border: 1px solid #c2bfbf;
+  list-style: none;
+  position: fixed;
+  height: 100vh;
+  top:61px;
+ 
+}
+
+.sidebar ul {
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  gap: 15px;        
+  padding: 12px 0;  
+  font-size: larger;
+  
+}
+.sidebar li a {
+  text-decoration: none;
+  color : inherit
+}
+.sidebar li:hover {
+  background: #e4dfdf;
+  border-radius: 5px;
+
+}
+
+.content {
+  margin-left: 220px;  
+  padding: 90px;
+}
+
+
+
+/*Login css*/
+
+.login {
+  width: 300px;
+  margin: 0 auto;
+  padding: 10px;
+  border-radius: 10px;
+  text-align:center;
+  background: #d3d4d4;
+  color:#f00
+}
+
+.logn input {
+  width: 90%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.logn button {
+  width: 30%;
+  padding: 10px;
+}
+
+.login p a {
+  color: rgb(3, 111, 253);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*signup*/
+.sign {
+  width: 300px;
+   margin: 0 auto;
+   padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  background: #d4e9e2;
+  color: rgb(10, 15, 2);
+}
+
+.logn input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.logn button {
+  width: 40%;
+  border: none;
+  border-radius: 5px;
+  background: rgb(25, 0, 255);
+  color: #fff;
+  font-size: 16px;
+}
+
+.sign p a {
+  color: rgb(52, 49, 230);
+  font-weight: bold;
+}
