@@ -1,45 +1,57 @@
-import React from 'react'
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import Navbar from './Navbar'
-import Sidebar from './Sidebar'
+import React, { useState } from 'react';
+import { Routes, Route } from 'react-router-dom';
+
+import Navbar from './Navbar';
+import Sidebar from './Sidebar';
 import Home from './Home';
 import Gaming from './Gaming';
 import Trending from './Trending';
 import Music from './Music';
-import Login from './Login';
 import Signup from './Signup';
 import Videos from './Videos';
 import Play from './Play';
 
 function App() {
+  const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [searchQuery, setSearchQuery] = useState("");
+
   return (
-    <div>
-      <Navbar />
+    <>
+      {/* ✅ PASS onSearch */}
+      <Navbar
+        toggleSidebar={() => setSidebarOpen(!sidebarOpen)}
+        onSearch={setSearchQuery}
+      />
 
       <div className="main-container">
-        <Sidebar />
+        <Sidebar sidebarOpen={sidebarOpen} />
 
         <div className="content">
-
           <Routes>
-            <Route 
-              path="/" 
-              element={<><Home /><Videos /> </>} />
+            <Route
+              path="/"
+              element={
+                <>
+                  <Home />
+                  {/* ✅ SEARCH QUERY HERE */}
+                  <Videos searchQuery={searchQuery} />
+                </>
+              }
+            />
 
+            <Route path="/watch/:id" element={<Play />} />
             <Route path="/trending" element={<Trending />} />
             <Route path="/music" element={<Music />} />
             <Route path="/gaming" element={<Gaming />} />
-
-            <Route path="/login" element={<Login />} />
             <Route path="/signup" element={<Signup />} />
-        <Route path="/watch/:id" element={<Play />} />
-
           </Routes>
-
         </div>
       </div>
-    </div>
+    </>
   );
 }
+
+
+
 
 export default App;

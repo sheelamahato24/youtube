@@ -1,0 +1,236 @@
+/* ===== PAGE ===== */
+.play-container {
+  max-width: 980px;
+  margin: auto;
+  padding: 16px;
+  font-family: Roboto, Arial, sans-serif;
+  background: #fff;
+  color: #0f0f0f;
+}
+
+/* ===== VIDEO ===== */
+.video-frame {
+  width: 100%;
+  height: 520px;
+  border-radius: 12px;
+  border: none;
+}
+
+/* ===== TITLE ===== */
+.video-title {
+  margin: 12px 0 6px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ===== VIEWS ===== */
+.video-stats {
+  font-size: 14px;
+  color: #606060;
+  margin-bottom: 12px;
+}
+
+/* ===== CHANNEL ROW ===== */
+.channel-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* ===== CHANNEL INFO ===== */
+.channel-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.channel-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.channel-info b {
+  font-size: 14px;
+}
+
+.subscriber-count {
+  font-size: 12px;
+  color: #f10909;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.action-buttons button {
+  background: #f0eeee;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.action-buttons button:hover {
+  background: #987f7f;
+}
+
+/* ===== LIKE / DISLIKE ACTIVE ===== */
+.action-buttons button.liked,
+.action-buttons button.disliked {
+  background: #0f0f0f;
+  color: #fff;
+}
+
+/* ===== SUBSCRIBE ===== */
+.subscribe-btn {
+  background: #cd1e1e;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.subscribe-btn:hover {
+  background: #b01717;
+}
+
+.subscribed-btn {
+  background: #be1e1e;
+  color: #0f0f0f;
+  padding: 8px 14px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.subscribed-btn:hover {
+  background: #da2929;
+}
+
+/* ===== BELL ===== */
+.subscribe-bell {
+  position: relative;
+}
+
+.bell-icon {
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ===== BELL DROPDOWN ===== */
+.bell-dropdown {
+  position: absolute;
+  top: 42px;
+  right: 0;
+  background: #fff;
+  border-radius: 12px;
+  width: 180px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+  z-index: 100;
+}
+
+.bell-dropdown hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 4px 0;
+}
+
+/* ===== OPTIONS ===== */
+.option {
+  padding: 10px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.option:hover {
+  background: #f2f2f2;
+}
+
+.option.danger {
+  color: #d93025;
+}
+
+/* ===== COMMENTS ===== */
+.comments-section {
+  margin-top: 24px;
+}
+
+.comments-section h3 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* ===== ADD COMMENT ===== */
+.add-comment {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0 20px;
+}
+
+.add-comment input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.add-comment button {
+  background: #065fd4;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.add-comment button:hover {
+  background: #0547a0;
+}
+
+/* ===== USER COMMENT ===== */
+.user-comment {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.user-comment b {
+  font-size: 13px;
+}
+
+.user-comment p {
+  font-size: 14px;
+  color: #0f0f0f;
+}
+
+/* ===== LOAD MORE BUTTON ===== */
+.load-more-btn {
+  background: #f2f2f2;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.load-more-btn:hover {
+  background: #e5e5e5;
+}

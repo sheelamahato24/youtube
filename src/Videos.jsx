@@ -1,12 +1,12 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";  // ADD THIS
 
-export default function Videos() {
+export default function Videos(searchQuery) {
   const [videos, setVideos] = useState([]);
 
   useEffect(() => {
     fetchVideos();
-  }, []);
+  }, [searchQuery]);
 
   async function fetchVideos() {
     const API_KEY = "AIzaSyA8c7NK0krghZq6Ju1gl7YQrVnj-OsnMpw";
